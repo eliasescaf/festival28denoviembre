@@ -1,0 +1,19 @@
+# Ignorar archivos de sistema de Linux y macOS
+.DS_Store
+Thumbs.db
+*~
+
+# Ignorar logs de error
+*.log
+
+# Ignorar archivos temporales de editores
+.vscode/
+.idea/
+
+# Por seguridad, si llegas a tener archivos de configuración locales
+wp-config.php
+.env
+
+# Archivos de respaldo que a veces crea LocalWP
+*.zip
+*.tar.gz
